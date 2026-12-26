@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "trailwright",
+  "version": "${version}",
+  "name": "Trailwright",
+  "description": "Draw curved paths and bridges with a wand, preview them, then build.",
+  "environment": "*",
+  "entrypoints": { "main": ["trailwright.Trailwright"] },
+  "depends": { "fabricloader": ">=0.19.0", "minecraft": "~26.4", "java": ">=25", "fabric-api": "*" }
+}
